@@ -1,0 +1,31 @@
+{
+  "name": "queue-tutorial",
+  "version": "1.0.0",
+  "description": "Proyecto educativo para aprender BullMQ sobre Valkey con ioredis",
+  "type": "module",
+  "main": "index-basic.js",
+  "scripts": {
+    "start": "node index-basic.js",
+    "basic": "node index-basic.js",
+    "scaling": "node index-scaling.js",
+    "advanced": "node index-advanced.js",
+    "worker": "node worker-basic.js",
+    "worker:advanced": "node worker-advanced.js",
+    "dev": "node --watch index-basic.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["bullmq", "valkey", "redis", "queue", "tutorial", "nodejs", "express"],
+  "author": "Developer Tutorial",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "pnpm@10.29.2",
+  "dependencies": {
+    "bullmq": "^5.67.3",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "ioredis": "^5.9.2",
+    "iovalkey": "^0.3.3"
+  }
+}
